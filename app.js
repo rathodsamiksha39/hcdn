@@ -5,7 +5,7 @@ const httpProxy = require("http-proxy");
 const app = express();
 
 const proxy = httpProxy.createProxyServer({
-  target: "http://india.satishcdn.com:8080",
+  target: "http://eclipse.satishserver.ggff.net:8080",
   ws: true,
   changeOrigin: true
 });
